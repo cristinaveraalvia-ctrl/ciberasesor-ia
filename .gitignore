@@ -1,0 +1,12 @@
+# Claves y entornos: NUNCA se suben
+.env
+.venv/
+venv/
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+# Documentos pesados o con derechos de autor (se cargan desde tu PC con scripts/ingest.py)
+docs/*.pdf
+# Streamlit: secretos locales
+.streamlit/secrets.toml
