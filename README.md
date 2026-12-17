@@ -5,7 +5,7 @@ base vectorial persistente (**Supabase / PGVector**), **herramientas** externas,
 persistente (**PostgresSaver**), **registro e inicio de sesión** (**Supabase Auth**), interfaz propia en
 **Streamlit** y despliegue en **Render**.
 
-**URL de la aplicación desplegada:** _(pegar aquí la URL de Render)_
+**URL de la aplicación desplegada:** https://ciberasesor-ia.onrender.com
 
 ## Arquitectura
 
